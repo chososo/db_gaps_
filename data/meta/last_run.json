@@ -1,444 +1,437 @@
 {
-  "run_at_utc": "2026-11-30T22:49:00Z",
+  "run_at_utc": "2026-12-02T07:08:07Z",
   "n_codes": 188,
   "n_ok": 188,
   "n_fail": 0,
-  "rows_processed": 4137,
+  "rows_processed": 4139,
   "cols_processed": 188,
   "failures": [],
   "per_code": [
     {
       "code": "411060",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1188,
+      "rows_new": 2,
+      "rows_total": 1190,
       "ok": true
     },
     {
       "code": "132030",
       "source": "yfinance",
       "rows_new": 2,
-      "rows_total": 3943,
-      "ok": true
-    },
-    {
-      "code": "144600",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3745,
-      "ok": true
-    },
-    {
-      "code": "292560",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2086,
+      "rows_total": 3945,
       "ok": true
     },
     {
       "code": "261220",
       "source": "yfinance",
-      "rows_new": 0,
-      "rows_total": 2398,
+      "rows_new": 3,
+      "rows_total": 2401,
       "ok": true
     },
     {
-      "code": "261240",
+      "code": "144600",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2399,
+      "rows_new": 2,
+      "rows_total": 3747,
+      "ok": true
+    },
+    {
+      "code": "292560",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2088,
       "ok": true
     },
     {
       "code": "271060",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2287,
-      "ok": true
-    },
-    {
-      "code": "379800",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1358,
-      "ok": true
-    },
-    {
-      "code": "379810",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1358,
+      "rows_new": 2,
+      "rows_total": 2289,
       "ok": true
     },
     {
       "code": "360750",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1523,
+      "rows_new": 2,
+      "rows_total": 1525,
+      "ok": true
+    },
+    {
+      "code": "261240",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2401,
+      "ok": true
+    },
+    {
+      "code": "379800",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1360,
       "ok": true
     },
     {
       "code": "133690",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3932,
-      "ok": true
-    },
-    {
-      "code": "367380",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1469,
+      "rows_new": 2,
+      "rows_total": 3934,
       "ok": true
     },
     {
       "code": "381180",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1359,
+      "rows_new": 2,
+      "rows_total": 1361,
       "ok": true
     },
     {
-      "code": "379780",
+      "code": "379810",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1358,
+      "rows_new": 2,
+      "rows_total": 1360,
       "ok": true
     },
     {
       "code": "360200",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1523,
+      "rows_new": 2,
+      "rows_total": 1525,
+      "ok": true
+    },
+    {
+      "code": "367380",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1471,
+      "ok": true
+    },
+    {
+      "code": "379780",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1360,
       "ok": true
     },
     {
       "code": "371160",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1434,
-      "ok": true
-    },
-    {
-      "code": "251350",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2489,
+      "rows_new": 2,
+      "rows_total": 1436,
       "ok": true
     },
     {
       "code": "449180",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 955,
+      "rows_new": 2,
+      "rows_total": 957,
+      "ok": true
+    },
+    {
+      "code": "251350",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2491,
       "ok": true
     },
     {
       "code": "448290",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 959,
+      "rows_new": 2,
+      "rows_total": 961,
       "ok": true
     },
     {
       "code": "241180",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2577,
-      "ok": true
-    },
-    {
-      "code": "245710",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2521,
+      "rows_new": 2,
+      "rows_total": 2579,
       "ok": true
     },
     {
       "code": "453810",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 859,
+      "rows_new": 2,
+      "rows_total": 861,
       "ok": true
     },
     {
       "code": "453870",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 864,
+      "rows_new": 2,
+      "rows_total": 866,
+      "ok": true
+    },
+    {
+      "code": "245710",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2523,
       "ok": true
     },
     {
       "code": "448300",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 959,
-      "ok": true
-    },
-    {
-      "code": "414780",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1131,
+      "rows_new": 2,
+      "rows_total": 961,
       "ok": true
     },
     {
       "code": "283580",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2166,
+      "rows_new": 2,
+      "rows_total": 2168,
       "ok": true
     },
     {
       "code": "200250",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3017,
+      "rows_new": 2,
+      "rows_total": 3019,
+      "ok": true
+    },
+    {
+      "code": "414780",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1133,
       "ok": true
     },
     {
       "code": "372330",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1434,
-      "ok": true
-    },
-    {
-      "code": "219480",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2760,
+      "rows_new": 2,
+      "rows_total": 1436,
       "ok": true
     },
     {
       "code": "192090",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3105,
+      "rows_new": 2,
+      "rows_total": 3107,
+      "ok": true
+    },
+    {
+      "code": "219480",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2762,
       "ok": true
     },
     {
       "code": "245340",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2522,
+      "rows_new": 2,
+      "rows_total": 2524,
       "ok": true
     },
     {
       "code": "168580",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3402,
-      "ok": true
-    },
-    {
-      "code": "304940",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1995,
-      "ok": true
-    },
-    {
-      "code": "195980",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3046,
-      "ok": true
-    },
-    {
-      "code": "143850",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3743,
+      "rows_new": 2,
+      "rows_total": 3404,
       "ok": true
     },
     {
       "code": "488500",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 568,
+      "rows_new": 2,
+      "rows_total": 570,
       "ok": true
     },
     {
-      "code": "099140",
+      "code": "304940",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4129,
+      "rows_new": 2,
+      "rows_total": 1997,
       "ok": true
     },
     {
-      "code": "238720",
+      "code": "143850",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2603,
+      "rows_new": 2,
+      "rows_total": 3745,
+      "ok": true
+    },
+    {
+      "code": "195980",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3048,
       "ok": true
     },
     {
       "code": "101280",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4129,
+      "rows_new": 2,
+      "rows_total": 4131,
+      "ok": true
+    },
+    {
+      "code": "099140",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 4131,
       "ok": true
     },
     {
       "code": "245360",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2531,
+      "rows_new": 2,
+      "rows_total": 2533,
       "ok": true
     },
     {
-      "code": "195930",
+      "code": "238720",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3052,
-      "ok": true
-    },
-    {
-      "code": "280930",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2189,
+      "rows_new": 2,
+      "rows_total": 2605,
       "ok": true
     },
     {
       "code": "256440",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2438,
+      "rows_new": 2,
+      "rows_total": 2440,
       "ok": true
     },
     {
-      "code": "195970",
+      "code": "195930",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3047,
+      "rows_new": 2,
+      "rows_total": 3054,
       "ok": true
     },
     {
-      "code": "250730",
+      "code": "280930",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2469,
-      "ok": true
-    },
-    {
-      "code": "195920",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3051,
-      "ok": true
-    },
-    {
-      "code": "310080",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1936,
+      "rows_new": 2,
+      "rows_total": 2191,
       "ok": true
     },
     {
       "code": "291130",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2113,
+      "rows_new": 2,
+      "rows_total": 2115,
       "ok": true
     },
     {
-      "code": "105010",
+      "code": "250730",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4055,
+      "rows_new": 2,
+      "rows_total": 2471,
+      "ok": true
+    },
+    {
+      "code": "195970",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3049,
+      "ok": true
+    },
+    {
+      "code": "195920",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3053,
+      "ok": true
+    },
+    {
+      "code": "310080",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1938,
       "ok": true
     },
     {
       "code": "411860",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1183,
+      "rows_new": 2,
+      "rows_total": 1185,
       "ok": true
     },
     {
       "code": "379790",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1358,
+      "rows_new": 2,
+      "rows_total": 1360,
+      "ok": true
+    },
+    {
+      "code": "105010",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 4057,
       "ok": true
     },
     {
       "code": "499150",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 482,
+      "rows_new": 2,
+      "rows_total": 484,
       "ok": true
     },
     {
       "code": "189400",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3149,
+      "rows_new": 2,
+      "rows_total": 3151,
       "ok": true
     },
     {
       "code": "381170",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1358,
-      "ok": true
-    },
-    {
-      "code": "487230",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 578,
+      "rows_new": 2,
+      "rows_total": 1360,
       "ok": true
     },
     {
       "code": "458730",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 823,
+      "rows_new": 2,
+      "rows_total": 825,
       "ok": true
     },
     {
-      "code": "457480",
+      "code": "487230",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 843,
-      "ok": true
-    },
-    {
-      "code": "456600",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 843,
+      "rows_new": 2,
+      "rows_total": 580,
       "ok": true
     },
     {
       "code": "371460",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1440,
+      "rows_new": 2,
+      "rows_total": 1442,
       "ok": true
     },
     {
-      "code": "446720",
+      "code": "457480",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 968,
+      "rows_new": 2,
+      "rows_total": 845,
+      "ok": true
+    },
+    {
+      "code": "456600",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 845,
       "ok": true
     },
     {
       "code": "465580",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 776,
+      "rows_new": 2,
+      "rows_total": 778,
       "ok": true
     },
     {
       "code": "446770",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 968,
+      "rows_new": 2,
+      "rows_total": 970,
       "ok": true
     },
     {
@@ -449,703 +442,752 @@
       "ok": true
     },
     {
-      "code": "497570",
+      "code": "446720",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 488,
-      "ok": true
-    },
-    {
-      "code": "452360",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 882,
+      "rows_new": 2,
+      "rows_total": 970,
       "ok": true
     },
     {
       "code": "402970",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1227,
+      "rows_new": 2,
+      "rows_total": 1229,
+      "ok": true
+    },
+    {
+      "code": "497570",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 490,
       "ok": true
     },
     {
       "code": "390390",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1303,
+      "rows_new": 2,
+      "rows_total": 1305,
       "ok": true
     },
     {
-      "code": "463680",
+      "code": "452360",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 804,
-      "ok": true
-    },
-    {
-      "code": "453640",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 882,
+      "rows_new": 2,
+      "rows_total": 884,
       "ok": true
     },
     {
       "code": "429000",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1091,
+      "rows_new": 2,
+      "rows_total": 1093,
       "ok": true
     },
     {
       "code": "182480",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3184,
+      "rows_new": 2,
+      "rows_total": 3186,
       "ok": true
     },
     {
-      "code": "200030",
+      "code": "453640",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3009,
+      "rows_new": 2,
+      "rows_total": 884,
+      "ok": true
+    },
+    {
+      "code": "463680",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 806,
       "ok": true
     },
     {
       "code": "453650",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 882,
+      "rows_new": 2,
+      "rows_total": 884,
+      "ok": true
+    },
+    {
+      "code": "200030",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3011,
       "ok": true
     },
     {
       "code": "218420",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2814,
+      "rows_new": 2,
+      "rows_total": 2816,
       "ok": true
     },
     {
       "code": "352560",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 593,
+      "rows_new": 2,
+      "rows_total": 595,
       "ok": true
     },
     {
       "code": "493420",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 520,
-      "ok": true
-    },
-    {
-      "code": "245350",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2521,
+      "rows_new": 2,
+      "rows_total": 522,
       "ok": true
     },
     {
       "code": "287180",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2165,
+      "rows_new": 2,
+      "rows_total": 2167,
       "ok": true
     },
     {
       "code": "494410",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 510,
+      "rows_new": 2,
+      "rows_total": 512,
+      "ok": true
+    },
+    {
+      "code": "245350",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2523,
       "ok": true
     },
     {
       "code": "460660",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 818,
+      "rows_new": 2,
+      "rows_total": 820,
       "ok": true
     },
     {
       "code": "185680",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3176,
-      "ok": true
-    },
-    {
-      "code": "453660",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 882,
+      "rows_new": 2,
+      "rows_total": 3178,
       "ok": true
     },
     {
       "code": "463640",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 804,
+      "rows_new": 2,
+      "rows_total": 806,
       "ok": true
     },
     {
       "code": "453630",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 882,
+      "rows_new": 2,
+      "rows_total": 884,
+      "ok": true
+    },
+    {
+      "code": "453660",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 884,
       "ok": true
     },
     {
       "code": "463690",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 804,
+      "rows_new": 2,
+      "rows_total": 806,
       "ok": true
     },
     {
       "code": "069500",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4130,
+      "rows_new": 2,
+      "rows_total": 4132,
       "ok": true
     },
     {
       "code": "229200",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2706,
-      "ok": true
-    },
-    {
-      "code": "102110",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4130,
+      "rows_new": 2,
+      "rows_total": 2708,
       "ok": true
     },
     {
       "code": "278530",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2181,
+      "rows_new": 2,
+      "rows_total": 2183,
       "ok": true
     },
     {
-      "code": "148020",
+      "code": "102110",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3682,
-      "ok": true
-    },
-    {
-      "code": "310970",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 136,
+      "rows_new": 2,
+      "rows_total": 4132,
       "ok": true
     },
     {
       "code": "278540",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2189,
+      "rows_new": 2,
+      "rows_total": 2191,
       "ok": true
     },
     {
       "code": "232080",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2677,
+      "rows_new": 2,
+      "rows_total": 2679,
       "ok": true
     },
     {
-      "code": "152100",
+      "code": "148020",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3624,
+      "rows_new": 2,
+      "rows_total": 3684,
+      "ok": true
+    },
+    {
+      "code": "310970",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 138,
       "ok": true
     },
     {
       "code": "294400",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2082,
+      "rows_new": 2,
+      "rows_total": 2084,
+      "ok": true
+    },
+    {
+      "code": "152100",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3626,
       "ok": true
     },
     {
       "code": "361580",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1513,
+      "rows_new": 2,
+      "rows_total": 1515,
       "ok": true
     },
     {
       "code": "226490",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2731,
+      "rows_new": 2,
+      "rows_total": 2733,
       "ok": true
     },
     {
       "code": "277630",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2233,
-      "ok": true
-    },
-    {
-      "code": "295040",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2082,
-      "ok": true
-    },
-    {
-      "code": "328370",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1798,
+      "rows_new": 2,
+      "rows_total": 2235,
       "ok": true
     },
     {
       "code": "302450",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2022,
+      "rows_new": 2,
+      "rows_total": 2024,
+      "ok": true
+    },
+    {
+      "code": "295040",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2084,
+      "ok": true
+    },
+    {
+      "code": "328370",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1800,
       "ok": true
     },
     {
       "code": "156080",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3407,
-      "ok": true
-    },
-    {
-      "code": "091160",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4129,
+      "rows_new": 2,
+      "rows_total": 3409,
       "ok": true
     },
     {
       "code": "161510",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3467,
+      "rows_new": 2,
+      "rows_total": 3469,
       "ok": true
     },
     {
       "code": "102780",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4129,
+      "rows_new": 2,
+      "rows_total": 4131,
+      "ok": true
+    },
+    {
+      "code": "091160",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 4131,
       "ok": true
     },
     {
       "code": "395160",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1280,
+      "rows_new": 2,
+      "rows_total": 1282,
       "ok": true
     },
     {
       "code": "466920",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 763,
-      "ok": true
-    },
-    {
-      "code": "305720",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1987,
-      "ok": true
-    },
-    {
-      "code": "487240",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 578,
+      "rows_new": 2,
+      "rows_total": 765,
       "ok": true
     },
     {
       "code": "449450",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 931,
+      "rows_new": 2,
+      "rows_total": 933,
+      "ok": true
+    },
+    {
+      "code": "305720",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1989,
+      "ok": true
+    },
+    {
+      "code": "487240",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 580,
       "ok": true
     },
     {
       "code": "395270",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1280,
+      "rows_new": 2,
+      "rows_total": 1282,
       "ok": true
     },
     {
       "code": "315930",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1902,
+      "rows_new": 2,
+      "rows_total": 1904,
       "ok": true
     },
     {
       "code": "494670",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 511,
+      "rows_new": 2,
+      "rows_total": 513,
       "ok": true
     },
     {
       "code": "305540",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1987,
+      "rows_new": 2,
+      "rows_total": 1989,
       "ok": true
     },
     {
       "code": "445290",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 967,
+      "rows_new": 2,
+      "rows_total": 969,
       "ok": true
     },
     {
       "code": "455850",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 856,
-      "ok": true
-    },
-    {
-      "code": "463250",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 805,
+      "rows_new": 2,
+      "rows_total": 858,
       "ok": true
     },
     {
       "code": "466940",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 757,
+      "rows_new": 2,
+      "rows_total": 759,
       "ok": true
     },
     {
-      "code": "462010",
+      "code": "463250",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 811,
-      "ok": true
-    },
-    {
-      "code": "139260",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3816,
+      "rows_new": 2,
+      "rows_total": 807,
       "ok": true
     },
     {
       "code": "434730",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1062,
+      "rows_new": 2,
+      "rows_total": 1064,
+      "ok": true
+    },
+    {
+      "code": "139260",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3818,
+      "ok": true
+    },
+    {
+      "code": "462010",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 813,
       "ok": true
     },
     {
       "code": "091180",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4129,
-      "ok": true
-    },
-    {
-      "code": "091170",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4130,
-      "ok": true
-    },
-    {
-      "code": "139230",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3803,
+      "rows_new": 2,
+      "rows_total": 4131,
       "ok": true
     },
     {
       "code": "325010",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1814,
+      "rows_new": 2,
+      "rows_total": 1816,
       "ok": true
     },
     {
       "code": "363580",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1488,
+      "rows_new": 2,
+      "rows_total": 1490,
       "ok": true
     },
     {
-      "code": "227540",
+      "code": "091170",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2709,
+      "rows_new": 2,
+      "rows_total": 4132,
       "ok": true
     },
     {
-      "code": "139270",
+      "code": "139230",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3781,
+      "rows_new": 2,
+      "rows_total": 3805,
       "ok": true
     },
     {
       "code": "139220",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3800,
+      "rows_new": 2,
+      "rows_total": 3802,
+      "ok": true
+    },
+    {
+      "code": "227540",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2711,
+      "ok": true
+    },
+    {
+      "code": "139270",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3783,
       "ok": true
     },
     {
       "code": "147970",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3647,
-      "ok": true
-    },
-    {
-      "code": "139250",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3803,
-      "ok": true
-    },
-    {
-      "code": "174350",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3266,
+      "rows_new": 2,
+      "rows_total": 3649,
       "ok": true
     },
     {
       "code": "227550",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2701,
+      "rows_new": 2,
+      "rows_total": 2703,
       "ok": true
     },
     {
       "code": "227570",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2705,
+      "rows_new": 2,
+      "rows_total": 2707,
       "ok": true
     },
     {
-      "code": "139290",
+      "code": "139250",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3809,
+      "rows_new": 2,
+      "rows_total": 3805,
+      "ok": true
+    },
+    {
+      "code": "174350",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3268,
       "ok": true
     },
     {
       "code": "315270",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1907,
+      "rows_new": 2,
+      "rows_total": 1909,
       "ok": true
     },
     {
       "code": "139240",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3759,
+      "rows_new": 2,
+      "rows_total": 3761,
       "ok": true
     },
     {
       "code": "227560",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2707,
+      "rows_new": 2,
+      "rows_total": 2709,
+      "ok": true
+    },
+    {
+      "code": "139290",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 3811,
       "ok": true
     },
     {
       "code": "488770",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 558,
-      "ok": true
-    },
-    {
-      "code": "459580",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 830,
+      "rows_new": 2,
+      "rows_total": 560,
       "ok": true
     },
     {
       "code": "423160",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1102,
+      "rows_new": 2,
+      "rows_total": 1104,
       "ok": true
     },
     {
       "code": "455890",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 848,
+      "rows_new": 2,
+      "rows_total": 850,
+      "ok": true
+    },
+    {
+      "code": "459580",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 832,
       "ok": true
     },
     {
       "code": "469830",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 741,
+      "rows_new": 2,
+      "rows_total": 743,
       "ok": true
     },
     {
       "code": "153130",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3594,
+      "rows_new": 2,
+      "rows_total": 3596,
       "ok": true
     },
     {
       "code": "456610",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 848,
+      "rows_new": 2,
+      "rows_total": 850,
       "ok": true
     },
     {
       "code": "196230",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2982,
+      "rows_new": 2,
+      "rows_total": 2984,
       "ok": true
     },
     {
       "code": "455960",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 843,
+      "rows_new": 2,
+      "rows_total": 845,
       "ok": true
     },
     {
       "code": "468370",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 755,
-      "ok": true
-    },
-    {
-      "code": "430500",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1080,
+      "rows_new": 2,
+      "rows_total": 757,
       "ok": true
     },
     {
       "code": "157450",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3537,
+      "rows_new": 2,
+      "rows_total": 3539,
+      "ok": true
+    },
+    {
+      "code": "430500",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1082,
       "ok": true
     },
     {
       "code": "114260",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4131,
+      "rows_new": 2,
+      "rows_total": 4133,
       "ok": true
     },
     {
       "code": "148070",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3679,
+      "rows_new": 2,
+      "rows_total": 3681,
       "ok": true
     },
     {
       "code": "439870",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1023,
-      "ok": true
-    },
-    {
-      "code": "114100",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 4108,
-      "ok": true
-    },
-    {
-      "code": "451530",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 914,
-      "ok": true
-    },
-    {
-      "code": "272560",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2275,
+      "rows_new": 2,
+      "rows_total": 1025,
       "ok": true
     },
     {
       "code": "302190",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2023,
+      "rows_new": 2,
+      "rows_total": 2025,
+      "ok": true
+    },
+    {
+      "code": "272560",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2277,
+      "ok": true
+    },
+    {
+      "code": "451530",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 916,
+      "ok": true
+    },
+    {
+      "code": "114100",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 4110,
       "ok": true
     },
     {
       "code": "298340",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1949,
+      "rows_new": 2,
+      "rows_total": 1951,
       "ok": true
     },
     {
       "code": "426150",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1094,
+      "rows_new": 2,
+      "rows_total": 1096,
       "ok": true
     },
     {
       "code": "152380",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3602,
+      "rows_new": 2,
+      "rows_total": 3604,
       "ok": true
     },
     {
       "code": "273130",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2276,
-      "ok": true
-    },
-    {
-      "code": "385540",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1327,
+      "rows_new": 2,
+      "rows_total": 2278,
       "ok": true
     },
     {
       "code": "0061Z0",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 350,
+      "rows_new": 2,
+      "rows_total": 352,
+      "ok": true
+    },
+    {
+      "code": "385540",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1329,
+      "ok": true
+    },
+    {
+      "code": "0016X0",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 436,
+      "ok": true
+    },
+    {
+      "code": "451540",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 916,
+      "ok": true
+    },
+    {
+      "code": "438330",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1025,
+      "ok": true
+    },
+    {
+      "code": "363570",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1472,
+      "ok": true
+    },
+    {
+      "code": "336160",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1715,
+      "ok": true
+    },
+    {
+      "code": "278620",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 2214,
       "ok": true
     },
     {
@@ -1156,171 +1198,129 @@
       "ok": true
     },
     {
-      "code": "451540",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 914,
-      "ok": true
-    },
-    {
-      "code": "0016X0",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 434,
-      "ok": true
-    },
-    {
-      "code": "438330",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1023,
-      "ok": true
-    },
-    {
-      "code": "363570",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1470,
-      "ok": true
-    },
-    {
-      "code": "278620",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2212,
-      "ok": true
-    },
-    {
-      "code": "336160",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1713,
-      "ok": true
-    },
-    {
       "code": "453850",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 887,
+      "rows_new": 2,
+      "rows_total": 889,
       "ok": true
     },
     {
       "code": "458250",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 835,
+      "rows_new": 2,
+      "rows_total": 837,
       "ok": true
     },
     {
       "code": "484790",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 593,
+      "rows_new": 2,
+      "rows_total": 595,
       "ok": true
     },
     {
       "code": "329750",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1778,
+      "rows_new": 2,
+      "rows_total": 1780,
       "ok": true
     },
     {
       "code": "472870",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 707,
-      "ok": true
-    },
-    {
-      "code": "305080",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1995,
+      "rows_new": 2,
+      "rows_total": 709,
       "ok": true
     },
     {
       "code": "476760",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 659,
+      "rows_new": 2,
+      "rows_total": 661,
       "ok": true
     },
     {
       "code": "308620",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1964,
+      "rows_new": 2,
+      "rows_total": 1966,
+      "ok": true
+    },
+    {
+      "code": "305080",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 1997,
       "ok": true
     },
     {
       "code": "476750",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 658,
+      "rows_new": 2,
+      "rows_total": 660,
       "ok": true
     },
     {
       "code": "489000",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 553,
+      "rows_new": 2,
+      "rows_total": 555,
       "ok": true
     },
     {
       "code": "267440",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 2320,
-      "ok": true
-    },
-    {
-      "code": "468380",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 755,
-      "ok": true
-    },
-    {
-      "code": "455660",
-      "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 862,
+      "rows_new": 2,
+      "rows_total": 2322,
       "ok": true
     },
     {
       "code": "458260",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 836,
+      "rows_new": 2,
+      "rows_total": 838,
       "ok": true
     },
     {
-      "code": "468630",
+      "code": "468380",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 755,
+      "rows_new": 2,
+      "rows_total": 757,
       "ok": true
     },
     {
       "code": "332620",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1759,
+      "rows_new": 2,
+      "rows_total": 1761,
+      "ok": true
+    },
+    {
+      "code": "468630",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 757,
+      "ok": true
+    },
+    {
+      "code": "455660",
+      "source": "yfinance",
+      "rows_new": 2,
+      "rows_total": 864,
       "ok": true
     },
     {
       "code": "332610",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 1760,
+      "rows_new": 2,
+      "rows_total": 1762,
       "ok": true
     },
     {
       "code": "182490",
       "source": "yfinance",
-      "rows_new": 1,
-      "rows_total": 3009,
+      "rows_new": 2,
+      "rows_total": 3011,
       "ok": true
     }
   ]
