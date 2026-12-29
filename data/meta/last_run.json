@@ -1,395 +1,416 @@
 {
-  "run_at_utc": "2026-12-28T20:15:21Z",
+  "run_at_utc": "2026-12-29T17:29:03Z",
   "n_codes": 188,
   "n_ok": 188,
   "n_fail": 0,
-  "rows_processed": 4157,
+  "rows_processed": 4158,
   "cols_processed": 188,
   "failures": [],
   "per_code": [
     {
+      "code": "411060",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1209,
+      "ok": true
+    },
+    {
       "code": "261220",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2419,
+      "rows_total": 2420,
       "ok": true
     },
     {
       "code": "144600",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3765,
-      "ok": true
-    },
-    {
-      "code": "261240",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2419,
-      "ok": true
-    },
-    {
-      "code": "292560",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2106,
+      "rows_total": 3766,
       "ok": true
     },
     {
       "code": "132030",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3963,
+      "rows_total": 3964,
       "ok": true
     },
     {
-      "code": "411060",
+      "code": "261240",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1208,
+      "rows_total": 2420,
+      "ok": true
+    },
+    {
+      "code": "292560",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2107,
       "ok": true
     },
     {
       "code": "271060",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2307,
+      "rows_total": 2308,
       "ok": true
     },
     {
       "code": "360750",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1543,
+      "rows_total": 1544,
       "ok": true
     },
     {
       "code": "379800",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1378,
-      "ok": true
-    },
-    {
-      "code": "133690",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3952,
+      "rows_total": 1379,
       "ok": true
     },
     {
       "code": "379810",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1378,
+      "rows_total": 1379,
+      "ok": true
+    },
+    {
+      "code": "133690",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3953,
       "ok": true
     },
     {
       "code": "381180",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1379,
+      "rows_total": 1380,
       "ok": true
     },
     {
       "code": "360200",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1543,
-      "ok": true
-    },
-    {
-      "code": "379780",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1378,
-      "ok": true
-    },
-    {
-      "code": "371160",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1454,
+      "rows_total": 1544,
       "ok": true
     },
     {
       "code": "367380",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1489,
+      "rows_total": 1490,
+      "ok": true
+    },
+    {
+      "code": "379780",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1379,
       "ok": true
     },
     {
       "code": "449180",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 975,
+      "rows_total": 976,
+      "ok": true
+    },
+    {
+      "code": "371160",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1455,
       "ok": true
     },
     {
       "code": "448290",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 979,
-      "ok": true
-    },
-    {
-      "code": "453810",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 879,
+      "rows_total": 980,
       "ok": true
     },
     {
       "code": "251350",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2509,
+      "rows_total": 2510,
+      "ok": true
+    },
+    {
+      "code": "453810",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 880,
       "ok": true
     },
     {
       "code": "241180",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2597,
+      "rows_total": 2598,
       "ok": true
     },
     {
       "code": "453870",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 884,
+      "rows_total": 885,
       "ok": true
     },
     {
       "code": "448300",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 979,
+      "rows_total": 980,
       "ok": true
     },
     {
       "code": "245710",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2541,
+      "rows_total": 2542,
       "ok": true
     },
     {
       "code": "283580",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2186,
-      "ok": true
-    },
-    {
-      "code": "414780",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1151,
+      "rows_total": 2187,
       "ok": true
     },
     {
       "code": "200250",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3037,
+      "rows_total": 3038,
+      "ok": true
+    },
+    {
+      "code": "414780",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1152,
       "ok": true
     },
     {
       "code": "372330",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1454,
-      "ok": true
-    },
-    {
-      "code": "219480",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2780,
+      "rows_total": 1455,
       "ok": true
     },
     {
       "code": "192090",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3125,
+      "rows_total": 3126,
       "ok": true
     },
     {
       "code": "245340",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2542,
+      "rows_total": 2543,
       "ok": true
     },
     {
-      "code": "488500",
+      "code": "219480",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 588,
+      "rows_total": 2781,
       "ok": true
     },
     {
       "code": "168580",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3422,
+      "rows_total": 3423,
+      "ok": true
+    },
+    {
+      "code": "488500",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 589,
       "ok": true
     },
     {
       "code": "304940",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2015,
+      "rows_total": 2016,
       "ok": true
     },
     {
       "code": "195980",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3066,
+      "rows_total": 3067,
       "ok": true
     },
     {
       "code": "143850",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3763,
+      "rows_total": 3764,
       "ok": true
     },
     {
       "code": "101280",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 4149,
+      "rows_total": 4150,
       "ok": true
     },
     {
       "code": "245360",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2551,
-      "ok": true
-    },
-    {
-      "code": "099140",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 4149,
+      "rows_total": 2552,
       "ok": true
     },
     {
       "code": "238720",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2623,
+      "rows_total": 2624,
       "ok": true
     },
     {
-      "code": "280930",
+      "code": "099140",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2209,
+      "rows_total": 4150,
       "ok": true
     },
     {
       "code": "195930",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3072,
+      "rows_total": 3073,
       "ok": true
     },
     {
       "code": "256440",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2458,
+      "rows_total": 2459,
+      "ok": true
+    },
+    {
+      "code": "280930",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2210,
       "ok": true
     },
     {
       "code": "195970",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3067,
+      "rows_total": 3068,
       "ok": true
     },
     {
       "code": "250730",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2489,
+      "rows_total": 2490,
       "ok": true
     },
     {
       "code": "291130",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2133,
-      "ok": true
-    },
-    {
-      "code": "310080",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1956,
+      "rows_total": 2134,
       "ok": true
     },
     {
       "code": "195920",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3071,
+      "rows_total": 3072,
+      "ok": true
+    },
+    {
+      "code": "310080",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1957,
       "ok": true
     },
     {
       "code": "379790",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1378,
+      "rows_total": 1379,
       "ok": true
     },
     {
       "code": "499150",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 502,
+      "rows_total": 503,
       "ok": true
     },
     {
       "code": "411860",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1203,
+      "rows_total": 1204,
       "ok": true
     },
     {
       "code": "105010",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 4075,
+      "rows_total": 4076,
       "ok": true
     },
     {
       "code": "381170",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1378,
-      "ok": true
-    },
-    {
-      "code": "189400",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3169,
+      "rows_total": 1379,
       "ok": true
     },
     {
       "code": "458730",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 843,
+      "rows_total": 844,
+      "ok": true
+    },
+    {
+      "code": "189400",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3170,
+      "ok": true
+    },
+    {
+      "code": "487230",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 599,
+      "ok": true
+    },
+    {
+      "code": "457480",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 864,
+      "ok": true
+    },
+    {
+      "code": "371460",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1461,
       "ok": true
     },
     {
@@ -400,724 +421,717 @@
       "ok": true
     },
     {
-      "code": "487230",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 598,
-      "ok": true
-    },
-    {
-      "code": "457480",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 863,
-      "ok": true
-    },
-    {
       "code": "456600",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 863,
-      "ok": true
-    },
-    {
-      "code": "371460",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1460,
+      "rows_total": 864,
       "ok": true
     },
     {
       "code": "465580",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 796,
+      "rows_total": 797,
       "ok": true
     },
     {
       "code": "446770",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 988,
+      "rows_total": 989,
       "ok": true
     },
     {
       "code": "446720",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 988,
+      "rows_total": 989,
       "ok": true
     },
     {
       "code": "497570",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 508,
+      "rows_total": 509,
       "ok": true
     },
     {
       "code": "402970",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1247,
-      "ok": true
-    },
-    {
-      "code": "452360",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 902,
+      "rows_total": 1248,
       "ok": true
     },
     {
       "code": "390390",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1323,
+      "rows_total": 1324,
       "ok": true
     },
     {
-      "code": "429000",
+      "code": "452360",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1111,
+      "rows_total": 903,
       "ok": true
     },
     {
       "code": "182480",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3204,
+      "rows_total": 3205,
+      "ok": true
+    },
+    {
+      "code": "429000",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1112,
       "ok": true
     },
     {
       "code": "463680",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 824,
+      "rows_total": 825,
       "ok": true
     },
     {
       "code": "453640",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 902,
+      "rows_total": 903,
       "ok": true
     },
     {
       "code": "453650",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 902,
-      "ok": true
-    },
-    {
-      "code": "200030",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3029,
+      "rows_total": 903,
       "ok": true
     },
     {
       "code": "352560",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 613,
+      "rows_total": 614,
+      "ok": true
+    },
+    {
+      "code": "200030",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3030,
       "ok": true
     },
     {
       "code": "218420",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2834,
+      "rows_total": 2835,
       "ok": true
     },
     {
       "code": "493420",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 540,
+      "rows_total": 541,
       "ok": true
     },
     {
       "code": "494410",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 530,
+      "rows_total": 531,
       "ok": true
     },
     {
       "code": "287180",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2185,
+      "rows_total": 2186,
       "ok": true
     },
     {
       "code": "460660",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 838,
+      "rows_total": 839,
       "ok": true
     },
     {
       "code": "245350",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2541,
+      "rows_total": 2542,
       "ok": true
     },
     {
       "code": "453630",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 902,
-      "ok": true
-    },
-    {
-      "code": "185680",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3196,
+      "rows_total": 903,
       "ok": true
     },
     {
       "code": "463640",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 824,
+      "rows_total": 825,
       "ok": true
     },
     {
       "code": "453660",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 902,
+      "rows_total": 903,
+      "ok": true
+    },
+    {
+      "code": "185680",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3197,
       "ok": true
     },
     {
       "code": "463690",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 824,
+      "rows_total": 825,
       "ok": true
     },
     {
       "code": "229200",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2726,
+      "rows_total": 2727,
       "ok": true
     },
     {
       "code": "278530",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2201,
-      "ok": true
-    },
-    {
-      "code": "102110",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 4150,
+      "rows_total": 2202,
       "ok": true
     },
     {
       "code": "069500",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 4150,
+      "rows_total": 4151,
       "ok": true
     },
     {
-      "code": "310970",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 156,
-      "ok": true
-    },
-    {
-      "code": "232080",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2697,
-      "ok": true
-    },
-    {
-      "code": "148020",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3702,
-      "ok": true
-    },
-    {
-      "code": "278540",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2209,
-      "ok": true
-    },
-    {
-      "code": "294400",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2102,
-      "ok": true
-    },
-    {
-      "code": "361580",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1533,
-      "ok": true
-    },
-    {
-      "code": "226490",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2751,
-      "ok": true
-    },
-    {
-      "code": "152100",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3644,
-      "ok": true
-    },
-    {
-      "code": "277630",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2253,
-      "ok": true
-    },
-    {
-      "code": "295040",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2102,
-      "ok": true
-    },
-    {
-      "code": "302450",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2042,
-      "ok": true
-    },
-    {
-      "code": "328370",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1818,
-      "ok": true
-    },
-    {
-      "code": "156080",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3427,
-      "ok": true
-    },
-    {
-      "code": "161510",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3487,
-      "ok": true
-    },
-    {
-      "code": "091160",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 4149,
-      "ok": true
-    },
-    {
-      "code": "395160",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1300,
-      "ok": true
-    },
-    {
-      "code": "102780",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 4149,
-      "ok": true
-    },
-    {
-      "code": "466920",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 783,
-      "ok": true
-    },
-    {
-      "code": "305720",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2007,
-      "ok": true
-    },
-    {
-      "code": "449450",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 951,
-      "ok": true
-    },
-    {
-      "code": "487240",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 598,
-      "ok": true
-    },
-    {
-      "code": "395270",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1300,
-      "ok": true
-    },
-    {
-      "code": "315930",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1922,
-      "ok": true
-    },
-    {
-      "code": "494670",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 531,
-      "ok": true
-    },
-    {
-      "code": "305540",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2007,
-      "ok": true
-    },
-    {
-      "code": "445290",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 987,
-      "ok": true
-    },
-    {
-      "code": "455850",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 876,
-      "ok": true
-    },
-    {
-      "code": "466940",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 777,
-      "ok": true
-    },
-    {
-      "code": "463250",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 825,
-      "ok": true
-    },
-    {
-      "code": "462010",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 831,
-      "ok": true
-    },
-    {
-      "code": "434730",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1082,
-      "ok": true
-    },
-    {
-      "code": "139260",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3836,
-      "ok": true
-    },
-    {
-      "code": "325010",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1834,
-      "ok": true
-    },
-    {
-      "code": "091180",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 4149,
-      "ok": true
-    },
-    {
-      "code": "139230",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3823,
-      "ok": true
-    },
-    {
-      "code": "091170",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 4150,
-      "ok": true
-    },
-    {
-      "code": "363580",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1508,
-      "ok": true
-    },
-    {
-      "code": "139220",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3820,
-      "ok": true
-    },
-    {
-      "code": "139270",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3801,
-      "ok": true
-    },
-    {
-      "code": "227540",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2729,
-      "ok": true
-    },
-    {
-      "code": "147970",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3667,
-      "ok": true
-    },
-    {
-      "code": "139250",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3823,
-      "ok": true
-    },
-    {
-      "code": "174350",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3286,
-      "ok": true
-    },
-    {
-      "code": "227550",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2721,
-      "ok": true
-    },
-    {
-      "code": "227570",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2725,
-      "ok": true
-    },
-    {
-      "code": "315270",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1927,
-      "ok": true
-    },
-    {
-      "code": "139240",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3779,
-      "ok": true
-    },
-    {
-      "code": "227560",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2727,
-      "ok": true
-    },
-    {
-      "code": "139290",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3829,
-      "ok": true
-    },
-    {
-      "code": "459580",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 850,
-      "ok": true
-    },
-    {
-      "code": "488770",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 578,
-      "ok": true
-    },
-    {
-      "code": "423160",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1122,
-      "ok": true
-    },
-    {
-      "code": "455890",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 868,
-      "ok": true
-    },
-    {
-      "code": "469830",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 761,
-      "ok": true
-    },
-    {
-      "code": "456610",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 868,
-      "ok": true
-    },
-    {
-      "code": "455960",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 863,
-      "ok": true
-    },
-    {
-      "code": "153130",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3614,
-      "ok": true
-    },
-    {
-      "code": "196230",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3002,
-      "ok": true
-    },
-    {
-      "code": "468370",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 775,
-      "ok": true
-    },
-    {
-      "code": "430500",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1100,
-      "ok": true
-    },
-    {
-      "code": "439870",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1043,
-      "ok": true
-    },
-    {
-      "code": "157450",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3557,
-      "ok": true
-    },
-    {
-      "code": "114260",
+      "code": "102110",
       "source": "pykrx",
       "rows_new": 1,
       "rows_total": 4151,
       "ok": true
     },
     {
-      "code": "148070",
+      "code": "310970",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3699,
+      "rows_total": 157,
       "ok": true
     },
     {
-      "code": "302190",
+      "code": "232080",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2698,
+      "ok": true
+    },
+    {
+      "code": "278540",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2210,
+      "ok": true
+    },
+    {
+      "code": "148020",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3703,
+      "ok": true
+    },
+    {
+      "code": "294400",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2103,
+      "ok": true
+    },
+    {
+      "code": "361580",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1534,
+      "ok": true
+    },
+    {
+      "code": "152100",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3645,
+      "ok": true
+    },
+    {
+      "code": "277630",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2254,
+      "ok": true
+    },
+    {
+      "code": "226490",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2752,
+      "ok": true
+    },
+    {
+      "code": "295040",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2103,
+      "ok": true
+    },
+    {
+      "code": "302450",
       "source": "pykrx",
       "rows_new": 1,
       "rows_total": 2043,
       "ok": true
     },
     {
-      "code": "272560",
+      "code": "328370",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2295,
+      "rows_total": 1819,
+      "ok": true
+    },
+    {
+      "code": "156080",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3428,
+      "ok": true
+    },
+    {
+      "code": "395160",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1301,
+      "ok": true
+    },
+    {
+      "code": "102780",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 4150,
+      "ok": true
+    },
+    {
+      "code": "161510",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3488,
+      "ok": true
+    },
+    {
+      "code": "091160",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 4150,
+      "ok": true
+    },
+    {
+      "code": "449450",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 952,
+      "ok": true
+    },
+    {
+      "code": "487240",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 599,
+      "ok": true
+    },
+    {
+      "code": "466920",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 784,
+      "ok": true
+    },
+    {
+      "code": "305720",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2008,
+      "ok": true
+    },
+    {
+      "code": "395270",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1301,
+      "ok": true
+    },
+    {
+      "code": "494670",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 532,
+      "ok": true
+    },
+    {
+      "code": "305540",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2008,
+      "ok": true
+    },
+    {
+      "code": "315930",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1923,
+      "ok": true
+    },
+    {
+      "code": "445290",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 988,
+      "ok": true
+    },
+    {
+      "code": "455850",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 877,
+      "ok": true
+    },
+    {
+      "code": "466940",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 778,
+      "ok": true
+    },
+    {
+      "code": "463250",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 826,
+      "ok": true
+    },
+    {
+      "code": "462010",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 832,
+      "ok": true
+    },
+    {
+      "code": "434730",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1083,
+      "ok": true
+    },
+    {
+      "code": "139260",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3837,
+      "ok": true
+    },
+    {
+      "code": "091180",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 4150,
+      "ok": true
+    },
+    {
+      "code": "325010",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1835,
+      "ok": true
+    },
+    {
+      "code": "091170",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 4151,
+      "ok": true
+    },
+    {
+      "code": "139230",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3824,
+      "ok": true
+    },
+    {
+      "code": "363580",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1509,
+      "ok": true
+    },
+    {
+      "code": "139220",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3821,
+      "ok": true
+    },
+    {
+      "code": "139270",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3802,
+      "ok": true
+    },
+    {
+      "code": "227540",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2730,
+      "ok": true
+    },
+    {
+      "code": "147970",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3668,
+      "ok": true
+    },
+    {
+      "code": "174350",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3287,
+      "ok": true
+    },
+    {
+      "code": "139250",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3824,
+      "ok": true
+    },
+    {
+      "code": "227550",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2722,
+      "ok": true
+    },
+    {
+      "code": "227570",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2726,
+      "ok": true
+    },
+    {
+      "code": "315270",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1928,
+      "ok": true
+    },
+    {
+      "code": "139290",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3830,
+      "ok": true
+    },
+    {
+      "code": "227560",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2728,
+      "ok": true
+    },
+    {
+      "code": "139240",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3780,
+      "ok": true
+    },
+    {
+      "code": "459580",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 851,
+      "ok": true
+    },
+    {
+      "code": "488770",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 579,
+      "ok": true
+    },
+    {
+      "code": "423160",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1123,
+      "ok": true
+    },
+    {
+      "code": "455890",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 869,
+      "ok": true
+    },
+    {
+      "code": "469830",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 762,
+      "ok": true
+    },
+    {
+      "code": "456610",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 869,
+      "ok": true
+    },
+    {
+      "code": "455960",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 864,
+      "ok": true
+    },
+    {
+      "code": "153130",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3615,
+      "ok": true
+    },
+    {
+      "code": "196230",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3003,
+      "ok": true
+    },
+    {
+      "code": "468370",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 776,
+      "ok": true
+    },
+    {
+      "code": "430500",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1101,
+      "ok": true
+    },
+    {
+      "code": "157450",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3558,
+      "ok": true
+    },
+    {
+      "code": "114260",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 4152,
+      "ok": true
+    },
+    {
+      "code": "439870",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1044,
+      "ok": true
+    },
+    {
+      "code": "148070",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3700,
+      "ok": true
+    },
+    {
+      "code": "302190",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2044,
       "ok": true
     },
     {
       "code": "451530",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 934,
+      "rows_total": 935,
+      "ok": true
+    },
+    {
+      "code": "272560",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2296,
       "ok": true
     },
     {
       "code": "114100",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 4128,
+      "rows_total": 4129,
       "ok": true
     },
     {
       "code": "298340",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1969,
+      "rows_total": 1970,
       "ok": true
     },
     {
       "code": "426150",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1114,
+      "rows_total": 1115,
+      "ok": true
+    },
+    {
+      "code": "152380",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 3623,
+      "ok": true
+    },
+    {
+      "code": "385540",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1348,
       "ok": true
     },
     {
@@ -1128,199 +1142,185 @@
       "ok": true
     },
     {
-      "code": "152380",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 3622,
-      "ok": true
-    },
-    {
-      "code": "385540",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1347,
-      "ok": true
-    },
-    {
       "code": "273130",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2296,
+      "rows_total": 2297,
       "ok": true
     },
     {
       "code": "0061Z0",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 370,
+      "rows_total": 371,
       "ok": true
     },
     {
       "code": "451540",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 934,
+      "rows_total": 935,
       "ok": true
     },
     {
       "code": "0016X0",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 454,
+      "rows_total": 455,
       "ok": true
     },
     {
       "code": "438330",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1043,
+      "rows_total": 1044,
       "ok": true
     },
     {
       "code": "363570",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1490,
-      "ok": true
-    },
-    {
-      "code": "336160",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1733,
+      "rows_total": 1491,
       "ok": true
     },
     {
       "code": "278620",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2232,
+      "rows_total": 2233,
       "ok": true
     },
     {
       "code": "453850",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 907,
+      "rows_total": 908,
       "ok": true
     },
     {
-      "code": "458250",
+      "code": "336160",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 855,
+      "rows_total": 1734,
       "ok": true
     },
     {
       "code": "484790",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 613,
+      "rows_total": 614,
       "ok": true
     },
     {
-      "code": "472870",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 727,
-      "ok": true
-    },
-    {
-      "code": "329750",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1798,
-      "ok": true
-    },
-    {
-      "code": "476760",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 679,
-      "ok": true
-    },
-    {
-      "code": "305080",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 2015,
-      "ok": true
-    },
-    {
-      "code": "476750",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 678,
-      "ok": true
-    },
-    {
-      "code": "308620",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 1984,
-      "ok": true
-    },
-    {
-      "code": "489000",
-      "source": "pykrx",
-      "rows_new": 1,
-      "rows_total": 573,
-      "ok": true
-    },
-    {
-      "code": "458260",
+      "code": "458250",
       "source": "pykrx",
       "rows_new": 1,
       "rows_total": 856,
       "ok": true
     },
     {
-      "code": "267440",
+      "code": "472870",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 2340,
+      "rows_total": 728,
       "ok": true
     },
     {
-      "code": "468380",
+      "code": "329750",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 775,
+      "rows_total": 1799,
+      "ok": true
+    },
+    {
+      "code": "476760",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 680,
+      "ok": true
+    },
+    {
+      "code": "476750",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 679,
+      "ok": true
+    },
+    {
+      "code": "308620",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 1985,
+      "ok": true
+    },
+    {
+      "code": "489000",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 574,
+      "ok": true
+    },
+    {
+      "code": "305080",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2016,
+      "ok": true
+    },
+    {
+      "code": "458260",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 857,
+      "ok": true
+    },
+    {
+      "code": "267440",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 2341,
       "ok": true
     },
     {
       "code": "455660",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 882,
+      "rows_total": 883,
       "ok": true
     },
     {
       "code": "468630",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 775,
+      "rows_total": 776,
       "ok": true
     },
     {
       "code": "332620",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1779,
+      "rows_total": 1780,
       "ok": true
     },
     {
       "code": "332610",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 1780,
+      "rows_total": 1781,
+      "ok": true
+    },
+    {
+      "code": "468380",
+      "source": "pykrx",
+      "rows_new": 1,
+      "rows_total": 776,
       "ok": true
     },
     {
       "code": "182490",
       "source": "pykrx",
       "rows_new": 1,
-      "rows_total": 3029,
+      "rows_total": 3030,
       "ok": true
     }
   ]
